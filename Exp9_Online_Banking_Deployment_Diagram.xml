@@ -1,0 +1,30 @@
+<mxGraphModel><root><mxCell id="0"/><mxCell id="1" parent="0"/>
+<!-- Title -->
+<mxCell id="100" value="Deployment Diagram — Online Banking System" style="text;fontStyle=1;fontSize=14;align=center;" vertex="1" parent="1"><mxGeometry x="100" y="10" width="500" height="30" as="geometry"/></mxCell>
+
+<!-- Client Device node -->
+<mxCell id="2" value="Client Device&#xa;(Web Browser / Mobile App)" style="shape=mxgraph.network.server;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="230" y="60" width="240" height="90" as="geometry"/></mxCell>
+<mxCell id="3" value="&lt;&lt;artifact&gt;&gt;&#xa;User Interface" style="shape=note;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="280" y="110" width="140" height="35" as="geometry"/></mxCell>
+
+<!-- Web Server node -->
+<mxCell id="10" value="Web Server" style="shape=mxgraph.network.server;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="230" y="200" width="240" height="90" as="geometry"/></mxCell>
+<mxCell id="11" value="&lt;&lt;artifact&gt;&gt;&#xa;Web Application" style="shape=note;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="280" y="250" width="140" height="35" as="geometry"/></mxCell>
+
+<!-- Application Server node -->
+<mxCell id="20" value="Application Server" style="shape=mxgraph.network.server;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="230" y="340" width="240" height="90" as="geometry"/></mxCell>
+<mxCell id="21" value="&lt;&lt;artifact&gt;&gt;&#xa;Banking Logic" style="shape=note;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="280" y="390" width="140" height="35" as="geometry"/></mxCell>
+
+<!-- Database Server node -->
+<mxCell id="30" value="Database Server" style="shape=mxgraph.network.server;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="60" y="480" width="220" height="90" as="geometry"/></mxCell>
+<mxCell id="31" value="&lt;&lt;artifact&gt;&gt;&#xa;Bank Database" style="shape=note;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="100" y="530" width="140" height="35" as="geometry"/></mxCell>
+
+<!-- Payment Gateway node -->
+<mxCell id="40" value="Payment Gateway" style="shape=mxgraph.network.server;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="420" y="480" width="220" height="90" as="geometry"/></mxCell>
+<mxCell id="41" value="&lt;&lt;artifact&gt;&gt;&#xa;External Banking Network" style="shape=note;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="430" y="530" width="200" height="35" as="geometry"/></mxCell>
+
+<!-- Connections -->
+<mxCell id="50" value="HTTPS" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;" edge="1" source="2" target="10" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="51" value="HTTP/REST" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;" edge="1" source="10" target="20" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="52" value="JDBC/SQL" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;" edge="1" source="20" target="30" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="53" value="SSL/TLS" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;" edge="1" source="20" target="40" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+</root></mxGraphModel>

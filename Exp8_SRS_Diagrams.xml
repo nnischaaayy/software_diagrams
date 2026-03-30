@@ -1,0 +1,75 @@
+<mxGraphModel><root><mxCell id="0"/><mxCell id="1" parent="0"/>
+<!-- === USE CASE DIAGRAM === -->
+<mxCell id="200" value="SRS — Use Case Diagram" style="text;fontStyle=1;fontSize=13;" vertex="1" parent="1"><mxGeometry x="20" y="10" width="300" height="25" as="geometry"/></mxCell>
+<mxCell id="2" value="Smart Parking System" style="swimlane;startSize=23;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="130" y="40" width="300" height="480" as="geometry"/></mxCell>
+
+<!-- Use cases -->
+<mxCell id="10" value="Register" style="ellipse;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="2"><mxGeometry x="50" y="40" width="140" height="40" as="geometry"/></mxCell>
+<mxCell id="11" value="Login" style="ellipse;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="2"><mxGeometry x="50" y="100" width="140" height="40" as="geometry"/></mxCell>
+<mxCell id="12" value="Search Parking" style="ellipse;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="2"><mxGeometry x="50" y="160" width="140" height="40" as="geometry"/></mxCell>
+<mxCell id="13" value="Check Slot Availability" style="ellipse;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="2"><mxGeometry x="50" y="220" width="140" height="40" as="geometry"/></mxCell>
+<mxCell id="14" value="Reserve Slot" style="ellipse;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="2"><mxGeometry x="50" y="280" width="140" height="40" as="geometry"/></mxCell>
+<mxCell id="15" value="Make Payment" style="ellipse;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="2"><mxGeometry x="50" y="340" width="140" height="40" as="geometry"/></mxCell>
+<mxCell id="16" value="Receive Confirmation" style="ellipse;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="2"><mxGeometry x="50" y="400" width="140" height="40" as="geometry"/></mxCell>
+<mxCell id="17" value="Cancel Booking" style="ellipse;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="2"><mxGeometry x="50" y="430" width="140" height="40" as="geometry"/></mxCell>
+<mxCell id="18" value="Manage Parking Slots" style="ellipse;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="2"><mxGeometry x="50" y="460" width="140" height="40" as="geometry"/></mxCell>
+
+<!-- Actors -->
+<mxCell id="20" value="Driver" style="shape=mxgraph.uml.actor;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="50" y="200" width="40" height="60" as="geometry"/></mxCell>
+<mxCell id="21" value="Payment Gateway" style="shape=mxgraph.uml.actor;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1"><mxGeometry x="480" y="350" width="40" height="60" as="geometry"/></mxCell>
+<mxCell id="22" value="Admin" style="shape=mxgraph.uml.actor;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="50" y="490" width="40" height="60" as="geometry"/></mxCell>
+
+<!-- Actor associations -->
+<mxCell id="30" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="20" target="10" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="31" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="20" target="11" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="32" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="20" target="12" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="33" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="20" target="14" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="34" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="20" target="15" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="35" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="21" target="15" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="36" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="22" target="18" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+<!-- === SEQUENCE DIAGRAM (SRS 6.3) === -->
+<mxCell id="300" value="SRS — Sequence Diagram" style="text;fontStyle=1;fontSize=13;" vertex="1" parent="1"><mxGeometry x="580" y="10" width="300" height="25" as="geometry"/></mxCell>
+<!-- Lifelines -->
+<mxCell id="301" value="User" style="shape=mxgraph.uml.actor;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="580" y="40" width="40" height="60" as="geometry"/></mxCell>
+<mxCell id="302" value="Parking System" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="680" y="50" width="120" height="40" as="geometry"/></mxCell>
+<mxCell id="303" value="Database" style="rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="850" y="50" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="304" value="Payment Gateway" style="rounded=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1"><mxGeometry x="1000" y="50" width="120" height="40" as="geometry"/></mxCell>
+<mxCell id="305" value="Notification Service" style="rounded=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1"><mxGeometry x="1180" y="50" width="120" height="40" as="geometry"/></mxCell>
+
+<!-- Sequence messages -->
+<mxCell id="310" value="searchParking(location)" style="endArrow=open;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="600" y="130" as="sourcePoint"/><mxPoint x="740" y="130" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="311" value="checkAvailability()" style="endArrow=open;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="740" y="170" as="sourcePoint"/><mxPoint x="900" y="170" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="312" value="slotList" style="dashed=1;endArrow=open;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="900" y="210" as="sourcePoint"/><mxPoint x="740" y="210" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="313" value="reserveSlot(slotID)" style="endArrow=open;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="600" y="250" as="sourcePoint"/><mxPoint x="740" y="250" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="314" value="processPayment(amount)" style="endArrow=open;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="740" y="290" as="sourcePoint"/><mxPoint x="1060" y="290" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="315" value="paymentSuccess" style="dashed=1;endArrow=open;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1060" y="330" as="sourcePoint"/><mxPoint x="740" y="330" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="316" value="storeBooking()" style="endArrow=open;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="740" y="370" as="sourcePoint"/><mxPoint x="900" y="370" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="317" value="sendConfirmation()" style="endArrow=open;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="740" y="410" as="sourcePoint"/><mxPoint x="1240" y="410" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="318" value="SMS/Email Confirmation" style="dashed=1;endArrow=open;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1240" y="450" as="sourcePoint"/><mxPoint x="600" y="450" as="targetPoint"/></mxGeometry></mxCell>
+
+<!-- === ACTIVITY DIAGRAM (SRS 6.2) === -->
+<mxCell id="400" value="SRS — Activity Diagram" style="text;fontStyle=1;fontSize=13;" vertex="1" parent="1"><mxGeometry x="20" y="540" width="300" height="25" as="geometry"/></mxCell>
+<mxCell id="401" value="" style="ellipse;aspect=fixed;fillColor=#000000;" vertex="1" parent="1"><mxGeometry x="100" y="575" width="20" height="20" as="geometry"/></mxCell>
+<mxCell id="402" value="User Login" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="70" y="610" width="120" height="40" as="geometry"/></mxCell>
+<mxCell id="403" value="Search Parking Location" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="70" y="670" width="120" height="40" as="geometry"/></mxCell>
+<mxCell id="404" value="Check Slot Availability" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="70" y="730" width="120" height="40" as="geometry"/></mxCell>
+<mxCell id="405" value="Slot Available?" style="rhombus;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="60" y="790" width="140" height="50" as="geometry"/></mxCell>
+<mxCell id="406" value="Select Slot" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="20" y="870" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="407" value="Show No Slot Available" style="rounded=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1"><mxGeometry x="160" y="870" width="120" height="40" as="geometry"/></mxCell>
+<mxCell id="408" value="Make Payment" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="20" y="930" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="409" value="Confirm Booking" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="20" y="990" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="410" value="Send Notification" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="20" y="1050" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="411" value="" style="ellipse;aspect=fixed;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="100" y="1110" width="20" height="20" as="geometry"/></mxCell>
+
+<mxCell id="420" style="endArrow=open;" edge="1" source="401" target="402" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="421" style="endArrow=open;" edge="1" source="402" target="403" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="422" style="endArrow=open;" edge="1" source="403" target="404" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="423" style="endArrow=open;" edge="1" source="404" target="405" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="424" value="Yes" style="endArrow=open;" edge="1" source="405" target="406" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="425" value="No" style="endArrow=open;" edge="1" source="405" target="407" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="426" style="endArrow=open;" edge="1" source="406" target="408" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="427" style="endArrow=open;" edge="1" source="408" target="409" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="428" style="endArrow=open;" edge="1" source="409" target="410" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="429" style="endArrow=open;" edge="1" source="410" target="411" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+</root></mxGraphModel>

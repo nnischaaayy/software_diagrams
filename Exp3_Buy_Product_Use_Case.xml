@@ -1,0 +1,31 @@
+<mxGraphModel><root><mxCell id="0"/><mxCell id="1" parent="0"/>
+<!-- System boundary -->
+<mxCell id="2" value="Online Shopping System" style="swimlane;startSize=23;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=13;" vertex="1" parent="1"><mxGeometry x="150" y="30" width="520" height="560" as="geometry"/></mxCell>
+<!-- Actor: Customer -->
+<mxCell id="3" value="Customer" style="shape=mxgraph.flowchart.start_2;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1"><mxGeometry x="30" y="270" width="50" height="50" as="geometry"/></mxCell>
+<mxCell id="3b" value="Customer" style="text;html=1;align=center;" vertex="1" parent="1"><mxGeometry x="18" y="325" width="74" height="20" as="geometry"/></mxCell>
+<!-- Use Cases -->
+<mxCell id="10" value="Browse Catalog" style="ellipse;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="2"><mxGeometry x="80" y="45" width="180" height="50" as="geometry"/></mxCell>
+<mxCell id="11" value="Select Items To Buy" style="ellipse;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="2"><mxGeometry x="290" y="45" width="180" height="50" as="geometry"/></mxCell>
+<mxCell id="12" value="Go To Checkout" style="ellipse;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="2"><mxGeometry x="80" y="135" width="180" height="50" as="geometry"/></mxCell>
+<mxCell id="13" value="Enter Shipping Information" style="ellipse;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="2"><mxGeometry x="80" y="220" width="180" height="50" as="geometry"/></mxCell>
+<mxCell id="14" value="Select Delivery Option (Next Day or 3-Day)" style="ellipse;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="2"><mxGeometry x="290" y="215" width="200" height="60" as="geometry"/></mxCell>
+<mxCell id="15" value="View Full Pricing Information" style="ellipse;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="2"><mxGeometry x="80" y="315" width="180" height="50" as="geometry"/></mxCell>
+<mxCell id="16" value="Enter Credit Card Information" style="ellipse;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="2"><mxGeometry x="80" y="400" width="180" height="50" as="geometry"/></mxCell>
+<mxCell id="17" value="Authorize Payment" style="ellipse;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="2"><mxGeometry x="290" y="395" width="150" height="50" as="geometry"/></mxCell>
+<mxCell id="18" value="Confirm Sale" style="ellipse;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="2"><mxGeometry x="290" y="465" width="150" height="50" as="geometry"/></mxCell>
+<mxCell id="19" value="Send Confirmation Email" style="ellipse;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="2"><mxGeometry x="80" y="490" width="180" height="50" as="geometry"/></mxCell>
+
+<!-- Actor associations -->
+<mxCell id="30" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="3" target="10" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="31" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="3" target="12" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="32" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="3" target="13" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="33" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="3" target="16" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+<!-- Flow -->
+<mxCell id="40" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="10" target="11" parent="2"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="41" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="13" target="14" parent="2"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="42" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="16" target="17" parent="2"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="43" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="17" target="18" parent="2"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="44" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="18" target="19" parent="2"><mxGeometry relative="1" as="geometry"/></mxCell>
+</root></mxGraphModel>
